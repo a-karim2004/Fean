@@ -1,0 +1,90 @@
+
+/* Animation de l’image */
+.scale-img {
+    transition: transform 0.4s ease;
+}
+
+.card-scale:hover .scale-img {
+    transform: scale(1.1);
+}
+
+.navbar-toggler{
+    border: 0;
+}
+
+.navbar-toggler:focus,
+.navbar-toggler:active{
+    outline: none;
+    box-shadow: none;
+}
+
+/* Barres */
+.toggler-icon{
+    width: 30px;
+    height: 3px;
+    background-color: red;
+    display: block;
+    transition: all 0.3s ease;
+}
+
+.middle-bar{
+    margin: 5px auto;
+}
+
+/* ÉTAT OUVERT (X) */
+.navbar-toggler:not(.collapsed) .top-bar{
+    transform: rotate(45deg);
+    transform-origin: 10% 10%;
+}
+
+.navbar-toggler:not(.collapsed) .middle-bar{
+    opacity: 0;
+}
+
+.navbar-toggler:not(.collapsed) .bottom-bar{
+    transform: rotate(-45deg);
+    transform-origin: 10% 90%;
+}
+
+/* ÉTAT FERMÉ (hamburger) */
+.navbar-toggler.collapsed .top-bar{
+    transform: rotate(0);
+}
+
+.navbar-toggler.collapsed .middle-bar{
+    opacity: 1;
+}
+
+.navbar-toggler.collapsed .bottom-bar{
+    transform: rotate(0);
+}
+/* Couleur par défaut (FERMÉ) */
+.navbar-toggler.collapsed .toggler-icon{
+    background-color: #777;
+}
+
+/* Couleur quand le menu est OUVERT */
+.navbar-toggler:not(.collapsed) .toggler-icon{
+    background-color: red;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.navbar-toggler:not(.collapsed) {
+    animation: spin 0.5s linear;
+}
+
+@media (max-width: 768.98px){
+    .infini{
+        background: url(/images/hero-bg.jpg);
+        background-size: cover;
+            background-position: center;
+    }
+}
